@@ -1,4 +1,4 @@
-# Quick transposition of "project functionality.docx"
+*Quick transposition of "project functionality.docx"*
 
 **Landing Page:**
 * Search by keyword
