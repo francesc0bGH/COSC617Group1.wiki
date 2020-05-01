@@ -1,7 +1,6 @@
 *Quick transposition of "project functionality.docx"*
 
 **Landing Page:**
-* Search by keyword
 * Login/open account
 * Recommendation
 * A picture gallery containing a few pictures with different activities.  User could select picture and take them to activity seen.  User
